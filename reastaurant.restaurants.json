@@ -1,0 +1,198 @@
+[{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a88629"
+  },
+  "restaurant_id": "1001",
+  "name": "Morris Park Bake Shop",
+  "borough": "Bronx",
+  "cuisine": "Bakery",
+  "address": {
+    "street": "Morris Park Ave",
+    "zipcode": "10462"
+  },
+  "grades": [
+    {
+      "grade": "A",
+      "score": 2
+    },
+    {
+      "grade": "A",
+      "score": 6
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a8862a"
+  },
+  "restaurant_id": "1002",
+  "name": "Pizza Palace",
+  "borough": "Brooklyn",
+  "cuisine": "Italian",
+  "address": {
+    "street": "Main Street",
+    "zipcode": "10001"
+  },
+  "grades": [
+    {
+      "grade": "A",
+      "score": 8
+    },
+    {
+      "grade": "B",
+      "score": 12
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a8862b"
+  },
+  "restaurant_id": "1003",
+  "name": "Indian Spice",
+  "borough": "Queens",
+  "cuisine": "Indian",
+  "address": {
+    "street": "Park Avenue",
+    "zipcode": "10025"
+  },
+  "grades": [
+    {
+      "grade": "A",
+      "score": 5
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a8862c"
+  },
+  "restaurant_id": "1004",
+  "name": "Burger House",
+  "borough": "Manhattan",
+  "cuisine": "American",
+  "address": {
+    "street": "Broadway",
+    "zipcode": "10012"
+  },
+  "grades": [
+    {
+      "grade": "A",
+      "score": 9
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a8862d"
+  },
+  "restaurant_id": "1005",
+  "name": "Chinese Corner",
+  "borough": "Bronx",
+  "cuisine": "Chinese",
+  "address": {
+    "street": "Hill Road",
+    "zipcode": "10451"
+  },
+  "grades": [
+    {
+      "grade": "B",
+      "score": 15
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a8862e"
+  },
+  "restaurant_id": "1006",
+  "name": "Tasty Bites",
+  "borough": "Queens",
+  "cuisine": "Continental",
+  "address": {
+    "street": "Lake Road",
+    "zipcode": "10035"
+  },
+  "grades": [
+    {
+      "grade": "A",
+      "score": 4
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a8862f"
+  },
+  "restaurant_id": "1007",
+  "name": "Royal Cafe",
+  "borough": "Brooklyn",
+  "cuisine": "Cafe",
+  "address": {
+    "street": "King Street",
+    "zipcode": "10018"
+  },
+  "grades": [
+    {
+      "grade": "A",
+      "score": 7
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a88630"
+  },
+  "restaurant_id": "1008",
+  "name": "Green Garden",
+  "borough": "Manhattan",
+  "cuisine": "Vegetarian",
+  "address": {
+    "street": "Green Street",
+    "zipcode": "10022"
+  },
+  "grades": [
+    {
+      "grade": "A",
+      "score": 3
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a88631"
+  },
+  "restaurant_id": "1009",
+  "name": "Food World",
+  "borough": "Bronx",
+  "cuisine": "Fast Food",
+  "address": {
+    "street": "Lake Avenue",
+    "zipcode": "10452"
+  },
+  "grades": [
+    {
+      "grade": "B",
+      "score": 18
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0ce72fcc908743e5a88632"
+  },
+  "restaurant_id": "1010",
+  "name": "Sweet Bakery",
+  "borough": "Queens",
+  "cuisine": "Bakery",
+  "address": {
+    "street": "Park Road",
+    "zipcode": "10045"
+  },
+  "grades": [
+    {
+      "grade": "A",
+      "score": 6
+    }
+  ]
+}]
