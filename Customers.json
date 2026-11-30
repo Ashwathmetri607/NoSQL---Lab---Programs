@@ -1,0 +1,5 @@
+{"_id":{"$oid":"6b0cebf8dffeab5567a1e22c"},"Cust_id":1,"Acc_Bal":1500,"Acc_Type":"Z"}
+{"_id":{"$oid":"6b0cebf8dffeab5567a1e22d"},"Cust_id":2,"Acc_Bal":2000,"Acc_Type":"Z"}
+{"_id":{"$oid":"6b0cebf8dffeab5567a1e22e"},"Cust_id":3,"Acc_Bal":800,"Acc_Type":"A"}
+{"_id":{"$oid":"6b0cebf8dffeab5567a1e22f"},"Cust_id":4,"Acc_Bal":2500,"Acc_Type":"A"}
+{"_id":{"$oid":"6b0cebf8dffeab5567a1e230"},"Cust_id":5,"Acc_Bal":1800,"Acc_Type":"Z"}
