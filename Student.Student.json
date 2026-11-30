@@ -1,0 +1,46 @@
+[{
+  "_id": {
+    "$oid": "6b03b44e893d6f7b4fad573d"
+  },
+  "RollNo": 2,
+  "Age": 22,
+  "Cont": 9976,
+  "email": "anushka.de9@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "6b03b44e893d6f7b4fad573e"
+  },
+  "RollNo": 3,
+  "Age": 21,
+  "Cont": 5576,
+  "email": "anubhav.de9@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "6b03b44e893d6f7b4fad573f"
+  },
+  "RollNo": 4,
+  "Age": 20,
+  "Cont": 4476,
+  "email": "pani.de9@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "6b03b44e893d6f7b4fad5740"
+  },
+  "RollNo": 10,
+  "Age": 23,
+  "Cont": 2276,
+  "email": "Abhinav@gmail.com"
+},
+{
+  "_id": {
+    "$oid": "6b03b732893d6f7b4fad5741"
+  },
+  "RollNo": "1BM26CS590-T",
+  "Age": 19,
+  "Cont": "8088510991",
+  "email": "ashwathkumar.cs26@bmsce.ac.in",
+  "Name": "Ashwathkumar"
+}]
